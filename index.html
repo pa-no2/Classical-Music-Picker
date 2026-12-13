@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classical Music Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="box">
+        <h1>Classical Music Picker</h1>
+        <p>Select a classical type below and click the button for a random piece.</p>
+
+        <label for="category">Choose a Type:</label>
+        <select id="category">
+            <option value="piano">Piano Concertos</option>
+            <option value="violin">Violin Concertos</option>
+            <option value="symphony">Symphonies</option>
+        </select>
+
+        <button onclick="pickSong()">Pick a Random Piece</button>
+
+        <p id="result">Your piece will show up here!</p>
+
+        <hr>
+
+        <p><strong>Included Types:</strong></p>
+        <ul>
+            <li>Piano Concertos</li>
+            <li>Violin Concertos</li>
+            <li>Symphonies</li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
